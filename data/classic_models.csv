@@ -1,0 +1,141 @@
+model,train_size,wrong_labels,random_state,train_accuracy,test_accuracy
+Logistic regression,50,0,0,100.0,74.2222
+Logistic regression,50,0,1,100.0,78.6667
+Logistic regression,50,0,2,100.0,84.8889
+Logistic regression,50,0,3,100.0,86.4444
+Logistic regression,50,0,4,100.0,83.7778
+Logistic regression,50,0,5,100.0,80.4444
+Logistic regression,50,0,6,100.0,75.5556
+Logistic regression,50,0,7,100.0,77.3333
+Logistic regression,50,0,8,100.0,86.2222
+Logistic regression,50,0,9,100.0,80.6667
+Logistic regression,100,0,0,100.0,89.7778
+Logistic regression,100,0,1,98.0,90.0
+Logistic regression,100,0,2,100.0,89.7778
+Logistic regression,100,0,3,100.0,90.0
+Logistic regression,100,0,4,100.0,90.8889
+Logistic regression,100,0,5,99.0,89.1111
+Logistic regression,100,0,6,100.0,85.7778
+Logistic regression,100,0,7,100.0,85.3333
+Logistic regression,100,0,8,100.0,89.3333
+Logistic regression,100,0,9,100.0,89.5556
+Logistic regression,200,0,0,99.5,92.6667
+Logistic regression,200,0,1,99.0,94.8889
+Logistic regression,200,0,2,99.0,91.3333
+Logistic regression,200,0,3,100.0,92.4444
+Logistic regression,200,0,4,99.0,92.6667
+Logistic regression,200,0,5,97.5,93.3333
+Logistic regression,200,0,6,100.0,94.0
+Logistic regression,200,0,7,100.0,91.5556
+Logistic regression,200,0,8,100.0,94.2222
+Logistic regression,200,0,9,98.5,92.2222
+Logistic regression,400,0,0,99.25,95.1111
+Logistic regression,400,0,1,99.0,95.1111
+Logistic regression,400,0,2,99.5,94.8889
+Logistic regression,400,0,3,99.75,95.7778
+Logistic regression,400,0,4,99.25,95.1111
+Logistic regression,400,0,5,98.5,95.1111
+Logistic regression,400,0,6,99.5,95.5556
+Logistic regression,400,0,7,98.75,94.8889
+Logistic regression,400,0,8,99.75,94.6667
+Logistic regression,400,0,9,98.75,94.0
+Logistic regression,800,0,0,99.375,95.5556
+Logistic regression,800,0,1,98.875,96.2222
+Logistic regression,800,0,2,98.5,95.5556
+Logistic regression,800,0,3,99.125,97.3333
+Logistic regression,800,0,4,98.5,96.0
+Logistic regression,800,0,5,98.625,96.0
+Logistic regression,800,0,6,99.0,96.4444
+Logistic regression,800,0,7,98.5,96.4444
+Logistic regression,800,0,8,98.875,96.2222
+Logistic regression,800,0,9,99.0,95.7778
+Logistic regression,1300,0,0,98.5385,96.8889
+Logistic regression,1300,0,1,98.3077,96.8889
+Logistic regression,1300,0,2,98.5385,96.6667
+Logistic regression,1300,0,3,98.3846,96.6667
+Logistic regression,1300,0,4,98.3077,96.8889
+Logistic regression,1300,0,5,98.2308,96.8889
+Logistic regression,1300,0,6,98.4615,96.8889
+Logistic regression,1300,0,7,98.3846,96.8889
+Logistic regression,1300,0,8,98.4615,96.8889
+Logistic regression,1300,0,9,98.3846,97.1111
+SVM,50,0,0,100.0,71.7778
+SVM,50,0,1,90.0,56.2222
+SVM,50,0,2,100.0,73.3333
+SVM,50,0,3,92.0,66.4444
+SVM,50,0,4,92.0,71.1111
+SVM,50,0,5,92.0,73.5556
+SVM,50,0,6,92.0,62.8889
+SVM,50,0,7,100.0,76.6667
+SVM,50,0,8,98.0,76.4444
+SVM,50,0,9,96.0,79.5556
+SVM,100,0,0,98.0,91.1111
+SVM,100,0,1,96.0,86.8889
+SVM,100,0,2,100.0,92.2222
+SVM,100,0,3,99.0,88.2222
+SVM,100,0,4,100.0,91.7778
+SVM,100,0,5,99.0,87.1111
+SVM,100,0,6,95.0,80.6667
+SVM,100,0,7,99.0,85.5556
+SVM,100,0,8,98.0,88.2222
+SVM,100,0,9,98.0,89.7778
+SVM,200,0,0,99.0,94.4444
+SVM,200,0,1,99.0,96.4444
+SVM,200,0,2,99.5,93.1111
+SVM,200,0,3,99.5,93.3333
+SVM,200,0,4,99.0,94.6667
+SVM,200,0,5,98.5,94.4444
+SVM,200,0,6,99.5,93.7778
+SVM,200,0,7,99.5,93.7778
+SVM,200,0,8,99.0,96.0
+SVM,200,0,9,99.0,94.2222
+SVM,400,0,0,99.5,96.2222
+SVM,400,0,1,99.5,97.7778
+SVM,400,0,2,100.0,96.6667
+SVM,400,0,3,100.0,96.6667
+SVM,400,0,4,99.5,97.7778
+SVM,400,0,5,99.5,97.1111
+SVM,400,0,6,99.75,96.8889
+SVM,400,0,7,99.5,97.1111
+SVM,400,0,8,100.0,97.5556
+SVM,400,0,9,99.75,95.3333
+SVM,800,0,0,99.625,98.4444
+SVM,800,0,1,99.75,98.4444
+SVM,800,0,2,99.25,98.2222
+SVM,800,0,3,99.625,98.8889
+SVM,800,0,4,99.5,98.0
+SVM,800,0,5,99.625,98.0
+SVM,800,0,6,99.625,98.4444
+SVM,800,0,7,99.25,98.4444
+SVM,800,0,8,99.25,98.2222
+SVM,800,0,9,99.75,98.2222
+SVM,1300,0,0,99.6154,98.6667
+SVM,1300,0,1,99.5385,98.6667
+SVM,1300,0,2,99.4615,98.6667
+SVM,1300,0,3,99.6154,98.8889
+SVM,1300,0,4,99.5385,98.8889
+SVM,1300,0,5,99.5385,98.4444
+SVM,1300,0,6,99.6154,98.6667
+SVM,1300,0,7,99.5385,98.6667
+SVM,1300,0,8,99.5385,98.4444
+SVM,1300,0,9,99.5385,98.4444
+Logistic regression,400,30,0,69.25,87.5556
+Logistic regression,400,30,1,68.75,87.7778
+Logistic regression,400,30,2,68.5,86.6667
+Logistic regression,400,30,3,69.75,86.6667
+Logistic regression,400,30,4,68.75,87.5556
+Logistic regression,400,30,5,71.0,88.0
+Logistic regression,400,30,6,70.25,86.6667
+Logistic regression,400,30,7,68.75,85.7778
+Logistic regression,400,30,8,69.5,82.8889
+Logistic regression,400,30,9,68.25,87.7778
+SVM,400,30,0,70.75,94.6667
+SVM,400,30,1,70.5,94.6667
+SVM,400,30,2,70.25,94.2222
+SVM,400,30,3,71.25,93.3333
+SVM,400,30,4,71.0,94.8889
+SVM,400,30,5,71.0,94.0
+SVM,400,30,6,70.0,94.2222
+SVM,400,30,7,69.25,92.8889
+SVM,400,30,8,70.75,94.2222
+SVM,400,30,9,70.5,95.1111

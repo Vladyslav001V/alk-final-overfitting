@@ -360,6 +360,7 @@ st.markdown(f"""
   so the real improvement can be a little smaller.
 - **With more time we would** try networks with more layers, bigger pictures, and more random starts for the CNN.
 - **Our idea for the future:** test the same methods on real economic data, for example predicting which bank loans will not be repaid. There, overfitting to old data could cost a bank real money.
+""")
 
 # ---------------------------------------------------------------- the authors
 st.divider()

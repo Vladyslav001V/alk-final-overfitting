@@ -31,7 +31,7 @@ How we collected it:
 
 | Name | Work |
 |---|---|
-| Vladyslav | TO FILL IN |
+| Vladyslav | Planned the project with the AI assistant (Claude), asked for the animation and the new design, checked the website, published it on GitHub and Streamlit. Claude wrote the code.|
 | Bartosz | TO FILL IN |
 | Nikolaos | TO FILL IN |
 

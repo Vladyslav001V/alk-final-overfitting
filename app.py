@@ -220,7 +220,8 @@ axes[0].set_ylabel("accuracy (%)")
 fig.suptitle("400 images, 30% wrong labels, mean of 10 networks")
 fig.tight_layout()
 st.pyplot(fig)
-st.markdown("Here, almost 100% accuracy on the training images is a warning, not a success: about one label in three is wrong, so a network that gets them all right has memorised the mistakes.")st.dataframe(table.style.format({"test accuracy (%)": "{:.1f}", "better by (points)": "{:.1f}", "p-value": "{:.1e}"}), hide_index=True)
+st.markdown("Here, almost 100% accuracy on the training images is a warning, not a success: about one label in three is wrong, so a network that gets them all right has memorised the mistakes.")
+st.dataframe(table.style.format({"test accuracy (%)": "{:.1f}", "better by (points)": "{:.1f}", "p-value": "{:.1e}"}), hide_index=True)
 st.caption("5.7e-09 means 0.0000000057. The table compares with the network with 256 neurons and no method: "
            f"{before.mean():.1f}%.")
 st.markdown("""

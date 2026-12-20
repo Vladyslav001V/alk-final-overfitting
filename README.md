@@ -32,7 +32,7 @@ How we collected it:
 | Name | Work |
 |---|---|
 | Vladyslav | Planned the project with the AI assistant (Claude), asked for the animation and the new design, checked the website, published it on GitHub and Streamlit. Claude wrote the code.|
-| Bartosz | TO FILL IN |
+| Bartosz | Checked the t-test results against the table and rewrote the In plain words sentence, added a limitation to section 6, reviewed the website and the code. |
 | Nikolaos | TO FILL IN |
 
 We used an AI assistant (Claude) to write the code and to draft the texts, also the hypothesis. What it got wrong is in section 6 of the website.

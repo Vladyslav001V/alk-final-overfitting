@@ -220,8 +220,7 @@ axes[0].set_ylabel("accuracy (%)")
 fig.suptitle("400 images, 30% wrong labels, mean of 10 networks")
 fig.tight_layout()
 st.pyplot(fig)
-st.markdown("A training accuracy near 100% is a bad sign here: 30% of these labels are wrong, so the network must have learned them by heart.")
-st.dataframe(table.style.format({"test accuracy (%)": "{:.1f}", "better by (points)": "{:.1f}", "p-value": "{:.1e}"}), hide_index=True)
+st.markdown("Here, almost 100% accuracy on the training images is a warning, not a success: about one label in three is wrong, so a network that gets them all right has memorised the mistakes.")st.dataframe(table.style.format({"test accuracy (%)": "{:.1f}", "better by (points)": "{:.1f}", "p-value": "{:.1e}"}), hide_index=True)
 st.caption("5.7e-09 means 0.0000000057. The table compares with the network with 256 neurons and no method: "
            f"{before.mean():.1f}%.")
 st.markdown("""
@@ -360,6 +359,7 @@ st.markdown(f"""
   so the real improvement can be a little smaller.
 - **With more time we would** try networks with more layers, bigger pictures, and more random starts for the CNN.
 """)
+- **Our idea for the future:** test the same methods on real economic data, for example predicting which bank loans will not be repaid. There, overfitting to old data could cost a bank real money.
 
 # ---------------------------------------------------------------- the authors
 st.divider()

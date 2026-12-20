@@ -230,7 +230,7 @@ All three p-values are far below 0.05 (and below 0.05 / 3 = 0.017, the stricter 
 
 We use a **paired** t-test because networks with the same `random_state` saw the same images and the same wrong labels.
 """)
-st.success("**In plain words:** when 30% of the labels are wrong, all three methods help. Luck alone would almost never give such differences.")
+st.success("**In plain words:** with 400 images and 30% wrong labels, every method gives better test accuracy: early stopping about 13 points, alpha = 1 about 12 and a smaller network about 7. Differences this big would almost never happen just by luck.")
 
 # ---------------------------------------------------------------- 4. our model (2 min)
 st.divider()

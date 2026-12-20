@@ -351,6 +351,7 @@ st.markdown(f"""
 - **What the AI got wrong:** we used Claude to write the code. Its first version of `load_data()` removed every network that had not finished in
   1 000 epochs. That looked like normal cleaning, but it deleted {100 * (~data["finished"]).mean():.0f}% of the rows, and for some settings
   of the small network no rows were left. The empty cells in our table showed the problem. Now we keep these networks.
+- **Our t-tests check only one example** (400 images, 30% wrong labels). With other settings the methods can help less or even hurt, like early stopping with 100 images.
 - **Limitations of our data:** one kind of images (small digits), one hidden layer, and wrong labels that are completely random.
   Real mistakes are not random: people mix up 4 and 9 more often than 0 and 1.
 - **Limitations of our model:** a straight line is too simple. For the size of the network it even gives the wrong direction (section 4). It can predict more than 100%, so we cut the prediction at 0 and 100.

@@ -1,0 +1,47 @@
+{
+  "metric": "accuracy",
+  "lower_is_better": false,
+  "keras_score": 0.9476,
+  "keras_score_without_dropout": 0.9409,
+  "sklearn_score": 0.9444,
+  "sklearn_model": "SVM",
+  "all_sklearn_scores": {
+    "MLP (64 neurons)": 0.9378,
+    "Logistic regression": 0.9267,
+    "SVM": 0.9444
+  },
+  "keras_runs": {
+    "without Dropout": [
+      0.94,
+      0.94,
+      0.9444,
+      0.94,
+      0.94
+    ],
+    "with Dropout": [
+      0.9533,
+      0.9533,
+      0.9533,
+      0.9467,
+      0.9311
+    ]
+  },
+  "best_epoch": {
+    "without Dropout": 26,
+    "with Dropout": 51
+  },
+  "val_loss": {
+    "without Dropout": {
+      "lowest": 0.2205,
+      "last": 0.2533
+    },
+    "with Dropout": {
+      "lowest": 0.1225,
+      "last": 0.26
+    }
+  },
+  "noise": 0.0108,
+  "network": "Conv2D 16 -> MaxPooling -> Flatten -> Dense 64 relu -> Dropout 0.5 -> Dense 10 softmax",
+  "train_images": 200,
+  "epochs": 150
+}
